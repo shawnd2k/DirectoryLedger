@@ -4,7 +4,7 @@
 
 Directory Ledger is a Windows tool for IT administrators. It shows who changed what in Active Directory and Group Policy, when and from where, with the values before and after. It also audits password policies and risky accounts. It only reads: it never changes your directory and never reads passwords.
 
-> ⚠️ **Version 1.0.x is a beta (pre-release).** It has been tested mostly with simulated data, not yet across a wide range of production domains. Check its findings before relying on them.
+> ⚠️ **Version 1.x is a beta (pre-release).** It has been tested mostly with simulated data, not yet across a wide range of production domains. Check its findings before relying on them.
 
 ## Screenshots
 
@@ -50,13 +50,17 @@ Check a download in PowerShell with `Get-FileHash`, and compare the result with 
 
 **Windows only records who made most changes if auditing is turned on.** The [User's Guide](Directory-Ledger-Users-Guide.pdf) explains how, and **Check setup** shows what is missing. Without it, many changes show "Not recorded". The password audit does not find breached, shared or blank passwords.
 
+## Updates and privacy
+
+Once a day the program downloads [updates.txt](updates.txt), a small signed file that lists the newest version, versions that are no longer supported, and canceled licenses. It can also carry a short message. The request includes the program's version number, but nothing about you, your license or your domain. Turn it off in **Settings > Updates**. Updates install only when you choose to, and only if they match their signed checksum.
+
 ## Buy a license
 
 Every download includes a full **14-day free trial**, with no sign-up. After that, collecting changes and auditing a real domain need a license key. Searching and exporting saved history keep working.
 
 1. **Order:** [open a "License request" issue](../../issues/new?title=License%20request) saying who the license is for and how many computers it will run on. **Issues are public, so don't post payment details or private information.** You'll be sent a secure payment link.
 2. **Receive your key:** after payment, your license key is emailed to you.
-3. **Activate:** choose **License...** at the bottom right, then paste the key or load the `.lic` file.
+3. **Activate:** choose **Help > License key** at the top, then paste the key or load the `.lic` file.
 
 One license covers everyone on one computer.
 

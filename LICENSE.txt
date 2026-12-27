@@ -46,6 +46,14 @@ protected by copyright law.
 
 8. License keys. Each license key is issued to one named customer and may not
    be shared, published or transferred without the Owner's written permission.
+   The Owner may cancel a key if payment is refunded or reversed, or if this
+   license is breached.
+
+9. Updates. Unless you turn it off, the Software checks once a day for a
+   signed file published by the Owner. That file can offer a new version,
+   end support for an old version, cancel a license key, or show a message.
+   A version that is no longer supported, or a canceled key, stops new
+   collections and audits. Records already saved stay available.
 
 MICROSOFT COMPONENTS AND TRADEMARKS
 The Software uses components of Microsoft Windows (Windows PowerShell, .NET
