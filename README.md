@@ -22,13 +22,18 @@ Get the latest version from **[Releases](../../releases)**:
 
 | File | What it is |
 |---|---|
-| `DirectoryLedger-<version>-x64.msi` | Windows installer (recommended) |
-| `DirectoryLedger-<version>.zip` | The same program as a folder that runs without installing |
+| `DirectoryLedger-<version>-x64.msi` | Windows installer (recommended). Includes everything below. |
+| `DirectoryLedger.exe` | Portable version: a single file that runs without installing |
+| `DirectoryLedgerCmd.exe` | Command line version, for scheduled collection and servers |
 | `*.sha256` | SHA-256 checksums for verifying downloads |
 
 Check a download in PowerShell with `Get-FileHash`, and compare the result with the `.sha256` file.
 
-**Requirements:** 64-bit Windows with Windows PowerShell 5.1, a connection to a domain controller, and a domain account. Not yet code-signed, so Windows SmartScreen may show "Windows protected your PC". Choose **More info ▸ Run anyway** only if the checksum matches.
+**Requirements:** 64-bit Windows 10, Windows 11 or Windows Server 2016+, a connection to a domain controller, and a domain account. Not yet code-signed, so Windows SmartScreen may show "Windows protected your PC". Choose **More info ▸ Run anyway** only if the checksum matches.
+
+## User's Guide
+
+**[Download the User's Guide (PDF)](Directory-Ledger-Users-Guide.pdf)**: setting up auditing, collecting on a schedule, finding who changed what, auditing passwords, troubleshooting and a printable checklist. It is also built into the program.
 
 ## What it does
 
@@ -43,7 +48,7 @@ Check a download in PowerShell with `Get-FileHash`, and compare the result with 
 - Domain and fine-grained password policies
 - Alignment with NIST SP 800-63B-4, PCI DSS, CJIS, NCSC, ANSSI and CNIL. HITRUST is included but **unverified**
 
-**Windows only records who made most changes if auditing is turned on.** The included guide explains how, and **Check setup** shows what is missing. Without it, many changes show "Not recorded". The password audit does not find breached, shared or blank passwords.
+**Windows only records who made most changes if auditing is turned on.** The [User's Guide](Directory-Ledger-Users-Guide.pdf) explains how, and **Check setup** shows what is missing. Without it, many changes show "Not recorded". The password audit does not find breached, shared or blank passwords.
 
 ## Buy a license
 
